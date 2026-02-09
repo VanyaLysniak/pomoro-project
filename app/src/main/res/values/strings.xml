@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Focus</string>
+    <string name="accessibility_service_description">Блокирует отвлекающие приложения во время режима фокуса</string>
+
+    <!-- Режимы -->
+    <string name="mode_focus">Фокус</string>
+    <string name="mode_rest">Отдых</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_name">Таймер фокуса</string>
+    <string name="notification_channel_description">Показывает оставшееся время</string>
+    <string name="notification_focus_title">Focus mode — осталось %d мин</string>
+    <string name="notification_rest_title">Rest mode — осталось %d мин</string>
+
+    <!-- Блокировка -->
+    <string name="blocking_message">Focus mode активен</string>
+    <string name="blocking_button_ok">OK</string>
+
+    <!-- Разрешения -->
+    <string name="permission_title">Необходимые разрешения</string>
+    <string name="permission_usage_stats_title">Доступ к статистике использования</string>
+    <string name="permission_usage_stats_desc">Для отслеживания запуска приложений</string>
+    <string name="permission_overlay_title">Наложение поверх других окон</string>
+    <string name="permission_overlay_desc">Для блокировки приложений</string>
+    <string name="permission_accessibility_title">Специальные возможности</string>
+    <string name="permission_accessibility_desc">Для перехвата открытия приложений</string>
+    <string name="permission_notification_title">Уведомления</string>
+    <string name="permission_notification_desc">Для показа таймера в статусной строке</string>
+    <string name="permission_grant">Предоставить</string>
+    <string name="permission_granted">Предоставлено</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_sound_enabled">Звук при завершении</string>
+    <string name="settings_blocked_apps">Заблокированные приложения</string>
+    <string name="settings_blocked_apps_focus">Приложения для блокировки в режиме Фокус</string>
+    <string name="settings_blocked_apps_rest">Приложения для блокировки в режиме Отдых</string>
+
+    <!-- Кнопки -->
+    <string name="button_reset">Сброс</string>
+</resources>

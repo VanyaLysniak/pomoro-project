@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Idle/Rest colors (зелёная гамма) -->
+    <color name="green_primary">#6B9080</color>
+    <color name="green_background">#1C1C1C</color>
+    <color name="green_surface">#2D2D2D</color>
+
+    <!-- Focus colors (красная гамма) -->
+    <color name="red_primary">#A66B6B</color>
+    <color name="red_background">#1C1C1C</color>
+    <color name="red_surface">#2D2D2D</color>
+
+    <!-- Common colors -->
+    <color name="background_dark">#1C1C1C</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+</resources>
